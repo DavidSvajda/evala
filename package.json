@@ -33,14 +33,14 @@
   },
   "devDependencies": {
     "@fontsource-variable/manrope": "^5.2.8",
-    "esbuild": "^0.25.12",
-    "eslint": "10.13.0",
-    "fake-indexeddb": "6.2.7",
+    "esbuild": "^0.28.2",
+    "eslint": "10.16.0",
+    "fake-indexeddb": "6.2.9",
     "fflate": "^0.8.2",
-    "globals": "17.13.0",
-    "playwright": "^1.56.1",
-    "prettier": "3.9.10",
-    "sharp": "^0.35.5"
+    "globals": "17.15.0",
+    "playwright": "^1.65.2",
+    "prettier": "3.10.2",
+    "sharp": "^0.35.6"
   },
   "overrides": {
     "minimatch": "11.0.1"
